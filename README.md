@@ -37,7 +37,17 @@
 
 [在线体验 ↗](https://buu206.github.io/minxing/) · [项目源码 ↗](https://github.com/buu206/minxing)
 
-### 02 / Biboo · AI 英语备课与跟读助教
+### 02 / 在场 · AI 自制综艺
+
+<a href="https://github.com/buu206/our-episode"><img src="https://raw.githubusercontent.com/buu206/our-episode/main/docs/images/zaichang-home.png" width="640" alt="在场首页：暖色开场、主题输入与悬浮 AI 导演"></a>
+
+把熟人聚会素材整理成一段自己的节目。通过悬浮 AI 导演沟通想法，选择拍法，生成带字幕、花字和旁白的候选短片，再校对、确认与导出。已实现持久制作任务、暂停恢复和分层成片检查；完整前后端在本机运行，综艺效果仍在迭代，目前没有公共演示后端。
+
+`AI 产品` `导演工作流` `Next.js` `FastAPI` `FFmpeg`
+
+[项目源码 ↗](https://github.com/buu206/our-episode) · [本机试用与功能说明 ↗](https://github.com/buu206/our-episode#readme)
+
+### 03 / Biboo · AI 英语备课与跟读助教
 
 面向 6–10 岁英语教学的 AI 产品 Demo。老师上传教学材料，生成带分步动画和单词示范音的可编辑 PPT，确认并发布跟读作业；孩子听示范、录音练习，需要人工判断的结果交给老师复核。已接入备课大模型、语音合成与口语评测，当前在本机运行。
 
@@ -45,7 +55,7 @@
 
 [项目源码 ↗](https://github.com/buu206/biboo-demo) · [功能与运行说明 ↗](https://github.com/buu206/biboo-demo#readme)
 
-### 03 / 灵犀 Lingxi · Agent 共创工作台
+### 04 / 灵犀 Lingxi · Agent 共创工作台
 
 <a href="https://github.com/buu206/lingxi"><img src="https://raw.githubusercontent.com/buu206/lingxi/a597d1694e39a2700fa219421c7b78346f539dc5/docs/images/lingxi-home.png" width="640" alt="灵犀首页：蓝色渐变、立体云朵与对话式灵感入口"></a>
 
@@ -55,22 +65,14 @@
 
 [项目源码 ↗](https://github.com/buu206/lingxi) · [功能与运行说明 ↗](https://github.com/buu206/lingxi#readme)
 
-### 04 / Landscape Sketch · 景观手绘 Skill
-
-将景观设计想法整理为图像模型可用的英文提示词，附中文说明、可调参数与图纸检查清单。覆盖彩平、透视、剖立面、分析图及四季氛围，提供儿童游乐园日夜景示例。
-
-`Agent Skill` `Prompt Design` `景观概念表达`
-
-[项目源码 ↗](https://github.com/buu206/landscape-sketch-skill) · [体验展示页 ↗](https://buu206.github.io/landscape-sketch-skill/)
-
 ### 全部公开仓库
 
 | 仓库 | 内容 | 入口 |
 | :--- | :--- | :--- |
 | [minxing](https://github.com/buu206/minxing) | 皿星：虚拟微生物培养、3D 观察与 AI 伙伴萤萤。 | [在线体验](https://buu206.github.io/minxing/) |
+| [our-episode](https://github.com/buu206/our-episode) | 在场：AI 导演沟通、视频编排、综艺包装与预览校对。 | [本机试用说明](https://github.com/buu206/our-episode#readme) |
 | [biboo-demo](https://github.com/buu206/biboo-demo) | Biboo：儿童英语备课、互动 PPT、跟读作业与老师复核。 | [功能与运行说明](https://github.com/buu206/biboo-demo#readme) |
 | [lingxi](https://github.com/buu206/lingxi) | 灵犀：Agent 共创、产品方案推导与项目检查工作台。 | [功能与运行说明](https://github.com/buu206/lingxi#readme) |
-| [landscape-sketch-skill](https://github.com/buu206/landscape-sketch-skill) | 景观手绘与效果图提示词 Skill、工作流和日夜景示例。 | [展示页](https://buu206.github.io/landscape-sketch-skill/) |
 | [hupu-home-court](https://github.com/buu206/hupu-home-court) | 体育社区单页课堂项目，滚动叙事与交互原型。 | [演示](https://buu206.github.io/hupu-home-court/) |
 | [buu206.github.io](https://github.com/buu206/buu206.github.io) | 个人网站：产品探索、工具实践与思考随笔。 | [个人网站](https://buu206.github.io/) |
 | [buu206](https://github.com/buu206/buu206) | 当前 GitHub 个人主页的介绍与内容索引。 | [GitHub 主页](https://github.com/buu206) |
