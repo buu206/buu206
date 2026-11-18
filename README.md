@@ -47,13 +47,17 @@
 
 [项目源码 ↗](https://github.com/buu206/our-episode) · [本机试用与功能说明 ↗](https://github.com/buu206/our-episode#readme)
 
-### 03 / Biboo · AI 英语备课与跟读助教
+### 03 / GU.AI · 像素桌面 AI 游戏创作台
 
-面向 6–10 岁英语教学的 AI 产品 Demo。老师上传教学材料，生成带分步动画和单词示范音的可编辑 PPT，确认并发布跟读作业；孩子听示范、录音练习，需要人工判断的结果交给老师复核。已接入备课大模型、语音合成与口语评测，当前在本机运行。
+<a href="https://github.com/buu206/GU.AI"><img src="https://raw.githubusercontent.com/buu206/GU.AI/main/docs/images/gu-desktop.png" width="640" alt="GU.AI 首页：赛博朋克像素桌面、游戏想法输入窗口与桌宠"></a>
 
-`AI 教育产品` `FastAPI` `互动 PPT` `语音评测` `人工复核`
+把游戏想法放进一台像素电脑。输入想法，先由 AI 整理可编辑方案，确认后创建本地项目，再进入制作终端和游戏预览。支持窗口拖拽缩放、项目文件夹、命令审批与可选语音输入，创作页和弹窗保持统一的赛博朋克风格。当前为本地 Electron 开发预览版，真实制作使用自己的 Codex 与素材服务；没有公共生成后端。
 
-[项目源码 ↗](https://github.com/buu206/biboo-demo) · [功能与运行说明 ↗](https://github.com/buu206/biboo-demo#readme)
+基于 Noobi.ai 的公开 Fork；上游尚未提供开源许可证，具体许可状态见项目说明。
+
+`AI 游戏创作` `像素桌面` `Electron` `React` `Codex`
+
+[项目源码 ↗](https://github.com/buu206/GU.AI) · [本机运行与功能说明 ↗](https://github.com/buu206/GU.AI/blob/main/README.zh-CN.md)
 
 ### 04 / 灵犀 Lingxi · Agent 共创工作台
 
@@ -71,7 +75,7 @@
 | :--- | :--- | :--- |
 | [minxing](https://github.com/buu206/minxing) | 皿星：虚拟微生物培养、3D 观察与 AI 伙伴萤萤。 | [在线体验](https://buu206.github.io/minxing/) |
 | [our-episode](https://github.com/buu206/our-episode) | 在场：AI 导演沟通、视频编排、综艺包装与预览校对。 | [本机试用说明](https://github.com/buu206/our-episode#readme) |
-| [biboo-demo](https://github.com/buu206/biboo-demo) | Biboo：儿童英语备课、互动 PPT、跟读作业与老师复核。 | [功能与运行说明](https://github.com/buu206/biboo-demo#readme) |
+| [GU.AI](https://github.com/buu206/GU.AI) | GU.AI：像素桌面、创作方案确认、Agent 制作与游戏预览。 | [本机运行与许可说明](https://github.com/buu206/GU.AI/blob/main/README.zh-CN.md) |
 | [lingxi](https://github.com/buu206/lingxi) | 灵犀：Agent 共创、产品方案推导与项目检查工作台。 | [功能与运行说明](https://github.com/buu206/lingxi#readme) |
 | [hupu-home-court](https://github.com/buu206/hupu-home-court) | 体育社区单页课堂项目，滚动叙事与交互原型。 | [演示](https://buu206.github.io/hupu-home-court/) |
 | [buu206.github.io](https://github.com/buu206/buu206.github.io) | 个人网站：产品探索、工具实践与思考随笔。 | [个人网站](https://buu206.github.io/) |
