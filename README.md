@@ -1,110 +1,107 @@
-<a href="https://buu206.github.io/"><img src="./assets/profile-banner.svg" width="100%" alt="田羽峰 · AI 产品经理｜努力验证每一个涌现的想法。产品探索、Agent 实践、持续写作。"></a>
+<a href="https://buu206.github.io/"><img src="./assets/profile-banner.svg" width="100%" alt="田羽峰 · AI 产品经理｜9年B端复杂交付与设计转型，聚焦企业级 RAG、人机边界、Eval 评测与 AI Native 原型落地。"></a>
 
 <p align="center">
   <a href="https://buu206.github.io/">个人网站 ↗</a> ·
-  <a href="#项目">项目</a> ·
-  <a href="#技能与关注方向">技能与标签</a> ·
-  <a href="#文章">文章</a> ·
+  <a href="#核心项目">核心项目</a> ·
+  <a href="#核心能力与方法论">能力与方法论</a> ·
+  <a href="#文章">思考文章</a> ·
   <a href="https://buu206.github.io/#contact">保持联系 ↗</a>
 </p>
 
-### 你好，我是田羽峰
+### 你好，我是田羽峰（Beijing）
 
-一名 AI 产品经理。我关心产品解决了谁的问题，也关心使用者能否理解它、信任它，并掌握自己的选择。
+**AI 产品经理｜9 年复杂 B 端项目交付 & 设计背景转型。**  
+我不只关心模型能生成什么，更关心**确定性程序与概率性模型的职责边界**、**真实业务里的防幻觉与成本账**，以及**使用者能否真正信任并持续复访**。
 
-这里记录我的公开项目、Agent 实践和文章。从一个具体场景出发，把想法做成可以体验的东西，再从反馈中继续调整。
+从真实企业级 RAG 知识问答落地，到独立用 Vibe Coding 把 AI 产品原型推向公网运行与数据观测——这里记录我的核心产品实践与复盘写作。
 
-## 技能与关注方向
+---
 
-`AI 产品经理` `Agent Skills` `系统提示词` `产品评测` `交互体验` `景观可视化` `持续写作`
+## 核心能力与方法论
 
-| 方向 | 实践内容 |
+`AI 产品规划（0→1 / 1→N）` `企业级 RAG 与 Dify` `人机边界设计` `Eval 评测与 Badcase 治理` `AIGC 多模态工作流` `Vibe Coding 原型落地`
+
+| 维度 | 核心方法与实战沉淀 |
 | :--- | :--- |
-| **AI 产品与评测** | 场景与需求分析、PRD 与系统提示词、生成式 AI 体验及评测复盘。 |
-| **Agent 与提示词** | 编写景观手绘 Skill，按图纸类型组织工作流，输出提示词、可调参数与检查清单。 |
-| **原型与交互** | 使用 HTML、CSS、JavaScript 制作网页；在体育社区课堂项目中实践 GSAP 滚动叙事与页内交互。 |
-| **工具与发布** | Codex、Pi Agent、GitHub CLI 与 GitHub Pages；公开记录项目和个人网站的迭代。 |
+| **To B 业务落地与 RAG** | 6 年大型文旅工程跨部门交付经验；主导工程文档 RAG 问答工具（Dify）试用落地，解决条款切分丢上下文与原文溯源，规划 OA 只读对接与 RBAC 权限方案。 |
+| **人机边界与防幻觉** | 坚持「确定性计算交给程序、概率性解释交给模型、关键操作由人确认」，落地快照过期提示、原文强绑定与无依据拒答机制。 |
+| **Eval 评测与商业算账** | 构建多维度评测用例与 Badcase 回归闭环；建立单期可变成本核算（抽帧优化/中间缓存/失败续跑）与 B/C 端转化漏斗测算模型。 |
+| **全栈原型验证力** | 熟练使用 Codex / Claude / Dify / Cloudflare Workers / Next.js，能独立跑通真实模型接入、限流网关与数据看板，加速 0→1 验证。 |
 
-## 项目
+---
 
-### 01 / 皿星 MINXING · AI 微生物培养探索
+## 核心项目
+
+### 01 / 皿星 MINXING · 虚拟微生物培养 + AI 探究伙伴「萤萤」
 
 <a href="https://buu206.github.io/minxing/"><img src="https://raw.githubusercontent.com/buu206/minxing/b501a335bb98f0eae40796dbca1f36da2aff011b/docs/screenshots/home-desktop.png" width="640" alt="皿星首页：微观菌群景观与 AI 伙伴萤萤"></a>
 
-面向学生的虚拟微生物培养产品原型。选择菌种与培养条件，在 3D 展台和数据监控之间观察变化、记录发现，也可以探索图鉴和菌落画室。AI 伙伴「萤萤」已接入 Qwen，结合当前培养记录回答问题；培养过程为教学模拟。
+面向初中生的交互式科学探索 AI 产品（**公网在线可体验**）。
+- **MVP 取舍**：首版砍掉重度账号与课堂后台，聚焦「创建 → 接种 → 3D 观察 → 记录 → AI 追问」单人闭环验证。
+- **人机三分边界**：本地程序计算确定性生长曲线（防科学数值幻觉），Cloudflare Worker 接入真实 **Qwen** 模型读取培养快照做启发式解释，关键操作由用户显式确认。
+- **Eval 与数据观测**：建立 5 维度问答评测集（事实一致/模拟边界/可理解性/引导/失败边界），自建 D1 限流配额与 `/admin` 近 7 日使用看板。
 
-`AI 产品` `Three.js` `Qwen` `Cloudflare Workers`
+`在线可体验` `人机边界` `Qwen` `Three.js` `Cloudflare Workers + D1` `Eval 评测`
 
-[在线体验 ↗](https://buu206.github.io/minxing/) · [项目源码 ↗](https://github.com/buu206/minxing)
+👉 **[立即在线体验 ↗](https://buu206.github.io/minxing/)** · [查看项目与产品说明 ↗](https://github.com/buu206/minxing)
 
-### 02 / 在场 · AI 自制综艺
+---
+
+### 02 / 在场 Our Episode · AIGC 熟人聚会个人综艺工作流
 
 <a href="https://github.com/buu206/our-episode"><img src="https://raw.githubusercontent.com/buu206/our-episode/main/docs/images/zaichang-home.png" width="640" alt="在场首页：暖色开场、主题输入与悬浮 AI 导演"></a>
 
-把熟人聚会素材整理成一段自己的节目。通过悬浮 AI 导演沟通想法，选择拍法，生成带字幕、花字和旁白的候选短片，再校对、确认与导出。已实现持久制作任务、暂停恢复和分层成片检查；完整前后端在本机运行，综艺效果仍在迭代，目前没有公共演示后端。
+把聚会零散手机素材整理成可分享的个人综艺短片（完整前后端可本机运行 + 公网轻量交互演示）。
+- **务实架构决策**：放弃不可控的全自主黑盒剪辑，采用 **DeepSeek 结构化编导提案 + MiniMax ASR/TTS + FFmpeg 确定性渲染**，通过素材 ID 与时间码强绑定原片事实。
+- **交互降负与质量保障**：将强制逐条核对重构为「概览确认 + 预览后局部修改」，通过 **1227 项后端与 387 项前端自动化测试**。
+- **单期控本设计**：以单期完整出片核算可变成本，结合抽帧密度优化、结果复用与失败节点续跑降低重复算力消耗。
 
-`AI 产品` `导演工作流` `Next.js` `FastAPI` `FFmpeg`
+`受控多模态工作流` `成本核算` `DeepSeek` `MiniMax` `Next.js` `FastAPI` `FFmpeg`
 
-[项目源码 ↗](https://github.com/buu206/our-episode) · [本机试用与功能说明 ↗](https://github.com/buu206/our-episode#readme)
+👉 **[在线交互演示 ↗](https://buu206.github.io/our-episode/)** · [完整源码与架构说明 ↗](https://github.com/buu206/our-episode)
 
-### 03 / GU.AI · 像素桌面 AI 游戏创作台
+---
 
-<a href="https://github.com/buu206/GU.AI"><img src="https://raw.githubusercontent.com/buu206/GU.AI/main/docs/images/gu-desktop.png" width="640" alt="GU.AI 首页：赛博朋克像素桌面、游戏想法输入窗口与桌宠"></a>
+### 03 / 企业级工程文档 RAG 问答实践（B 端业务落地沉淀）
 
-把游戏想法放进一台像素电脑。输入想法，先由 AI 整理可编辑方案，确认后创建本地项目，再进入制作终端和游戏预览。支持窗口拖拽缩放、项目文件夹、命令审批与可选语音输入，创作页和弹窗保持统一的赛博朋克风格。当前为本地 Electron 开发预览版，真实制作使用自己的 Codex 与素材服务；没有公共生成后端。
+面向大型文旅工程项目工作组（工程 / 成本 / 设计 / 办公室），解决合同、设计变更单、图纸目录与审批附件分散、跨部门查证耗时长的真实痛点。
+- **首版试用与真实排错**：基于 **Dify** 搭建项目组共享检索入口；解决早期固定字数切分导致金额与前提条件丢失的问题，优化为按条款切分 + 业务编号优先匹配 + 原文强制溯源，核心查证耗时由 **约 60 分钟降至 10 分钟（提效 83%）**。
+- **V1.1 平台化架构设计**：区分「静态合同条款（RAG）」与「动态审批节点（OA 只读接口）」混合路由，明确禁止审批写入权限，设计项目级 RBAC 撤权隔离与 12 条核心验收用例（AC01–AC12）。
 
-基于 Noobi.ai 的公开 Fork；上游尚未提供开源许可证，具体许可状态见项目说明。
+`To B 业务落地` `企业级 RAG` `Dify` `切片排错` `OA 只读路由` `RBAC 权限设计`
 
-`AI 游戏创作` `像素桌面` `Electron` `React` `Codex`
+---
 
-[项目源码 ↗](https://github.com/buu206/GU.AI) · [本机运行与功能说明 ↗](https://github.com/buu206/GU.AI/blob/main/README.zh-CN.md)
+## 更多实验与探索仓库
 
-### 04 / 灵犀 Lingxi · Agent 共创工作台
-
-<a href="https://github.com/buu206/lingxi"><img src="https://raw.githubusercontent.com/buu206/lingxi/a597d1694e39a2700fa219421c7b78346f539dc5/docs/images/lingxi-home.png" width="640" alt="灵犀首页：蓝色渐变、立体云朵与对话式灵感入口"></a>
-
-从一个想法开始，通过对话梳理需求、推导 Agent 产品方案，也可以检查已有项目并导出交接包。基于 Agent 工坊定制，重新设计蓝色渐变与立体云朵界面，加入产品列表、搜索筛选和想法草稿保存。当前在本机运行，真实对话需配置自己的模型服务。
-
-`AI 产品` `Agent 工作流` `React` `TypeScript` `Python`
-
-[项目源码 ↗](https://github.com/buu206/lingxi) · [功能与运行说明 ↗](https://github.com/buu206/lingxi#readme)
-
-### 全部公开仓库
-
-| 仓库 | 内容 | 入口 |
+| 仓库 | 方向说明 | 入口 |
 | :--- | :--- | :--- |
-| [minxing](https://github.com/buu206/minxing) | 皿星：虚拟微生物培养、3D 观察与 AI 伙伴萤萤。 | [在线体验](https://buu206.github.io/minxing/) |
-| [our-episode](https://github.com/buu206/our-episode) | 在场：AI 导演沟通、视频编排、综艺包装与预览校对。 | [本机试用说明](https://github.com/buu206/our-episode#readme) |
-| [GU.AI](https://github.com/buu206/GU.AI) | GU.AI：像素桌面、创作方案确认、Agent 制作与游戏预览。 | [本机运行与许可说明](https://github.com/buu206/GU.AI/blob/main/README.zh-CN.md) |
-| [lingxi](https://github.com/buu206/lingxi) | 灵犀：Agent 共创、产品方案推导与项目检查工作台。 | [功能与运行说明](https://github.com/buu206/lingxi#readme) |
-| [hupu-home-court](https://github.com/buu206/hupu-home-court) | 体育社区单页课堂项目，滚动叙事与交互原型。 | [演示](https://buu206.github.io/hupu-home-court/) |
-| [buu206.github.io](https://github.com/buu206/buu206.github.io) | 个人网站：产品探索、工具实践与思考随笔。 | [个人网站](https://buu206.github.io/) |
-| [buu206](https://github.com/buu206/buu206) | 当前 GitHub 个人主页的介绍与内容索引。 | [GitHub 主页](https://github.com/buu206) |
+| [landscape-sketch-skill](https://github.com/buu206/landscape-sketch-skill) | 景观手绘与效果图 Agent Skill：彩平、透视、剖立面与四季氛围提示词工作流 | [查看仓库](https://github.com/buu206/landscape-sketch-skill) |
+| [hupu-home-court](https://github.com/buu206/hupu-home-court) | 体育社区单页交互原型：GSAP 滚动叙事与视觉细节探索 | [在线演示](https://buu206.github.io/hupu-home-court/) |
+| [GU.AI](https://github.com/buu206/GU.AI) | 赛博朋克像素桌面 AI 游戏创作台（本地 Electron 预览版） | [查看源码](https://github.com/buu206/GU.AI) |
+| [buu206.github.io](https://github.com/buu206.github.io) | 个人网站：产品探索、工具实践与思考随笔 | [访问网站](https://buu206.github.io/) |
 
-[浏览全部仓库 ↗](https://github.com/buu206?tab=repositories)
+[浏览全部公开仓库 ↗](https://github.com/buu206?tab=repositories)
+
+---
 
 ## 文章
 
-把实践中的问题和判断写下来。以下文章均可直接打开公众号原文。
+把实践中的踩坑和判断写下来，以下文章均可直接打开公众号原文：
 
 | 文章 | 主题 |
 | :--- | :--- |
 | [AI产品经理最该补的一课：评测-生图Agent踩坑记](https://mp.weixin.qq.com/s/FZ6ikyZfcFKVSd_QdACczA) | AI 产品 · 评测复盘 |
-| [我不想当AI的狗，但我已经离不开它了](https://mp.weixin.qq.com/s/9V9A3rPhE8edlX4A97FhrQ) | AI 与人的关系 |
 | [系统提示词，其实就是写给AI的PRD](https://mp.weixin.qq.com/s/QqcKhCSQw93n_OK1ipQWBA) | 系统提示词 · 产品思考 |
-
-[在个人网站浏览文章 ↗](https://buu206.github.io/#notes)
-
-## 保持联系
-
-**下一个想法，从一次交流开始。**
-
-关于 AI、产品，或一个值得琢磨的问题，欢迎交流。
-
-- [打开我的个人网站 ↗](https://buu206.github.io/)
-- [进入「保持联系」页面 ↗](https://buu206.github.io/#contact)
-- [邮件联系：190782129@qq.com](mailto:190782129@qq.com)
+| [我不想当AI的狗，但我已经离不开它了](https://mp.weixin.qq.com/s/9V9A3rPhE8edlX4A97FhrQ) | AI 与人的关系 |
 
 ---
 
-<p align="center">记录思考，保持好奇。<br><sub>Stay curious. Keep making.</sub></p>
+## 保持联系
+
+关于 **AI 产品机会（北京）**、企业级 RAG 落地或任何值得琢磨的产品问题，欢迎随时交流：
+
+- 🌐 个人网站：[buu206.github.io](https://buu206.github.io/)
+- 📧 邮箱：[190782129@qq.com](mailto:190782129@qq.com)
+
+<p align="center"><sub>Stay curious. Ship real things.</sub></p>
